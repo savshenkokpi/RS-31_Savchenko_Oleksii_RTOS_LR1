@@ -22,3 +22,5 @@ BUT1: GND → BUT →PC13
 
 
 Відео програми роботи
+
+https://github.com/user-attachments/assets/93905c79-64cf-452c-8967-adc3c205905b
